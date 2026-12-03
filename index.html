@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clayton Detant | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: #222;
+      background: #fff;
+      line-height: 1.6;
+    }
+    a { color: #c8102e; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+    header { border-bottom: 1px solid #ddd; padding: 56px 0 40px; }
+    header h1 { font-size: 2.4rem; line-height: 1.2; }
+    header p { font-size: 1.15rem; color: #555; margin-top: 6px; }
+    nav { margin-top: 18px; font-family: Arial, sans-serif; font-size: 0.95rem; }
+    nav a { margin-right: 18px; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+
+    section { padding: 40px 0; border-bottom: 1px solid #ddd; }
+    section:last-of-type { border-bottom: none; }
+    h2 {
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #c8102e;
+      margin-bottom: 16px;
+    }
+    h3 { font-size: 1.5rem; line-height: 1.3; margin-bottom: 4px; }
+    .meta { font-family: Arial, sans-serif; font-size: 0.9rem; color: #777; margin-bottom: 18px; }
+    p + p { margin-top: 12px; }
+
+    .question {
+      font-style: italic;
+      background: #f4f4f4;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+    h4 { font-family: Arial, sans-serif; font-size: 1rem; margin: 24px 0 8px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 20px 0;
+    }
+    .stat { background: #f4f4f4; padding: 14px 16px; }
+    .stat b {
+      display: block;
+      font-family: Arial, sans-serif;
+      font-size: 1.7rem;
+      color: #c8102e;
+    }
+    .stat span { font-family: Arial, sans-serif; font-size: 0.85rem; color: #555; }
+
+    .links { margin-top: 24px; font-family: Arial, sans-serif; }
+    .links a {
+      display: inline-block;
+      margin: 0 10px 10px 0;
+      padding: 9px 16px;
+      border: 1px solid #c8102e;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .links a.primary { background: #c8102e; color: #fff; }
+    .links a:hover { opacity: 0.85; }
+
+    .tools { font-family: Arial, sans-serif; font-size: 0.9rem; color: #555; margin-top: 16px; }
+
+    footer { padding: 28px 0 48px; font-family: Arial, sans-serif; font-size: 0.85rem; color: #888; }
+
+    @media (max-width: 560px) {
+      header h1 { font-size: 1.9rem; }
+      .stats { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <h1>Clayton Detant</h1>
+      <p>Student at Howard University</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm a student at Howard University. This portfolio collects my data science work, starting with my final project for MATH 014: Introduction to Data Science, where I used Python to explore air quality in Washington, D.C.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <h3>Breathing Easy? Seasons, Weather, and Air Pollution Across D.C.</h3>
+      <p class="meta">MATH 014 Final Project &middot; Fall 2026</p>
+
+      <p>For this project I analyzed three years (2022 to 2024) of daily air quality data from six monitoring stations across Washington, D.C. I wanted to know how much the seasons and the weather affect pollution, and whether it matters which station the data comes from. I focused on three pollutants: ozone, fine particles (PM2.5), and nitrogen dioxide (NO&#8322;).</p>
+
+      <p class="question">What is the measurable relationship between changes in seasons and weather and the rate of pollution in the air across D.C.? And does the monitoring station used to collect the data impact this relationship?</p>
+
+      <div class="stats">
+        <div class="stat"><b>2&times;</b><span>more ozone in summer than in winter</span></div>
+        <div class="stat"><b>r = 0.67</b><span>link between temperature and ozone</span></div>
+        <div class="stat"><b>67%</b><span>of days had "Good" air quality</span></div>
+      </div>
+
+      <h4>Key findings</h4>
+      <ul>
+        <li>Ozone follows a strong seasonal pattern, peaking in June and July.</li>
+        <li>Temperature was the weather factor most closely tied to ozone. Humidity and wind had little effect, and PM2.5 was only weakly related to the weather.</li>
+        <li>The monitoring station changed pollution levels slightly, but every station followed the same seasonal pattern.</li>
+        <li>D.C.'s worst air day came from Canadian wildfire smoke in June 2023, when PM2.5 reached 111 &micro;g/m&sup3;.</li>
+      </ul>
+
+      <div class="links">
+        <a class="primary" href="https://github.com/CJDetant/Intro_DataScience_Fall2026">View on GitHub</a>
+        <a href="https://github.com/CJDetant/Intro_DataScience_Fall2026/tree/master/Final_Project">Project Files</a>
+      </div>
+
+      <p class="tools">Tools: Python, pandas, Matplotlib, Seaborn, Plotly, Jupyter Notebook</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>GitHub: <a href="https://github.com/CJDetant">github.com/CJDetant</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; 2026 Clayton Detant</div>
+  </footer>
+
+</body>
+</html>
